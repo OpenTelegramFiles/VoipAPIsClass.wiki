@@ -1,0 +1,36 @@
+<h1> SMSPVA</h1>
+
+<h2>class smspva - constructor -></h2>
+                              required arguments -> api_key -> smspva.com api key-> (string)
+
+<h2>METHODS</h2>
+
+<h3>get_balance -> return the balance in a (string) variable </h3>
+
+
+<h3>get_service_price -> return service price as (float) </h3>
+                                                  required arguments -> country -> country to check ->(string )  
+                                                                     -> service ->  service to check ->(string)  
+<h3>get_total_numbers_for_country ->returns the number of the remaining voips in a country</h3>
+                                                        required arguments -> country_id -> id of the country to check ->(string or int)
+  
+<h3>get_country_list  -> returns the country list as _python [list]_ (array) #updated at 07/07/2021</h3>
+
+<h3>get_service_list -> returns the service list as python [list] (array)#updated at 07/07/2021</h3>
+
+<h3>get_service_descriptions -> returns a string with services and their descriptions</h3> 
+
+                                                             required arguments->country id-> country where you want to buy the voip -> (string or int)
+                                                                               ->service -> product i want to buy -> (string)
+
+<h3>get_code - return the sms code for the number/order -> (string)</h3>
+                                                           required arguments->id-> id of the order -> (string or int)
+                                                                               country -> country of order ->(string )  
+                                                                               -> service -> service of order ->(string) 
+
+<h3>get_number -> return a python associative dict (associative array) like this {"number":"number", "id":ORDER_ID"}, if an error as occurred, returns None.
+                                                           required arguments->country -> country for order ->(string )  
+                                                                               -> service -> service for order ->(string) 
+<h3>ban_number -> ban an order/number ->returns (True) IF SUCCESS</h3>
+                                                           required arguments->id -> id of order ->(string )  
+                                                                               -> service -> service of order ->(string) 
