@@ -28,7 +28,7 @@
                                                                                country -> country of order ->(string )  
                                                                                -> service -> service of order ->(string) 
 
-<h3>get_number -> return a python associative dict (associative array) like this {"number":"number", "id":ORDER_ID"}, if an error as occurred, returns None.
+<h3>get_number -> return a python associative dict (associative array) like this {"number":"number", "id":ORDER_ID"}, if an error as occurred, returns None.</h3>
                                                            required arguments->country -> country for order ->(string )  
                                                                                -> service -> service for order ->(string) 
 <h3>ban_number -> ban an order/number ->returns (True) IF SUCCESS</h3>
