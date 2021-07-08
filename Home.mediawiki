@@ -1,0 +1,31 @@
+<h1>Welcome to the VoipAPIsClass wiki!</h1>
+
+<h2>class five_sim -> constructor </h2>
+                             required arguments -> api_key -> the 5sim.net api key -> (string)
+
+<h2>METHODS</h2>
+
+<h3>get_balance -> return the balance in a (string) variable </h3>
+
+<h3>get_frozen_balance -> return the frozen balance in a (string) variable </h3>
+
+<h3>get_rating -> return the rating in a (float) variable </h3>
+
+<h3>get_country_list -> return a python list(array) of country(string) </h3>
+
+<h3>get_product_list_activation ->return a product list for activations >>updated to 07/07/2021<< in a python list(array) of (string)</h3>
+
+<h3>ban_number -> ban a number/order (if possible return (True), if not, return (False) )-></h3>
+                                                        required arguments -> id -> id of the order ->(string or int)
+
+
+<h3>get_number -> get a number, for a service and a country-> return a python (dict) of  {"phone":result["phone"], "id": result["id"]} or
+None if an Error is found.</h3>
+                                                             required arguments->country-> country where you want to buy the voip -> (string)
+                                                                               ->product-> product i want to buy -> (string)
+                                                                               ->operator(optional, default = "any")-> voip operator ->(string)
+
+<h3>get_code - return the sms code for the number/order</h3>
+                                                           required arguments->id-> id of the order -> (string or int)
+
+
