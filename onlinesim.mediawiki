@@ -3,5 +3,25 @@
 <h2>class onlinesim - constructor -></h2>
                               required arguments -> api_key -> onlinesim.ru api key-> (string)
 
+<h2>METHODS</h2>
 
+<h3>get_balance -> return the balance in a (string) variable </h3>
+
+<h3>get_frozen_balance -> return the frozen balance in a (string) variable </h3>
+
+<h3>get_country_ids -> return a python associative dict(associative array) like this {"id":"country_ID", "name": "country"} </h3>
+
+<h3>get_total_numbers_for_country ->returns the number of the remaining voips in a country</h3>
+                                                        required arguments -> country_id -> id of the country to check ->(string or int)  
+<h3>get_code -> returns the voip verification message</h3>
+                                                        required arguments -> id -> id of the order ->(string or int)
+
+
+<h3>get_number -> get a number, for a service and a country-> return the "order ID"/"id of the order"(string) or
+None if an Error is found.</h3>
+                                                             required arguments->country id-> country where you want to buy the voip -> (string or int)
+                                                                               ->service -> product i want to buy -> (string)
+
+<h3>get_code - return the sms code for the number/order</h3>
+                                                           required arguments->id-> id of the order -> (string or int)
 
